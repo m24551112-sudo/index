@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>يداً بيد</title>
+    <style>
+        /* كود التنسيق CSS */
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Quicksand", sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 15px;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            color: #c5d7b7;
+            border: 1px solid #c5d7b7;
+            background: transparent;
+        }
+
+        .btn-secondary {
+            color: #ffffff;
+            background: #11431e;
+            margin-top: 2rem;
+        }
+
+        .btn-primary:hover, .btn-secondary:hover {
+            background-color: #2F3A32;
+            color: white;
+        }
+
+        header {
+            height: 100vh;
+            position: relative;
+            background: url('2.jpg') center center/cover no-repeat;
+        }
+
+        header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            background: rgba(0, 0, 0, 0.6);
+        }
+
+        header * {
+            z-index: 10;
+        }
+
+        #navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+        }
+
+        #navbar img {
+            width: 80px;
+        }
+
+        #navbar ul {
+            display: flex;
+        }
+
+        #navbar ul li a {
+            padding: 15px 20px;
+            color: #c5d7b7;
+            font-weight: 600;
+        }
+
+        #navbar ul li a:hover {
+            border-bottom: 2px solid #a3a6a0;
+        }
+
+        header .content {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 80vh;
+            text-align: center;
+        }
+
+        header .content h1 {
+            font-size: 50px;
+            color: #c5d7b7;
+            margin-bottom: 10px;
+        }
+
+        header .content p {
+            margin: 20px 0 40px;
+            color: #c5d7b7;
+            max-width: 700px;
+            font-size: 1.2rem;
+        }
+
+        #about {
+            background-color: #C8D8C0;
+            padding: 80px 0;
+        }
+
+        #about .title h2 {
+            font-size: 40px;
+            color: #11431e;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .about-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 3rem;
+            padding: 0 2rem;
+        }
+
+        .about-text {
+            flex: 1;
+        }
+
+        .about-text p {
+            color: #11431e;
+            font-weight: 500;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+
+        .about-image img {
+            width: 100%;
+            max-width: 450px;
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        @media (max-width: 768px) {
+            .about-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            #navbar img { margin: 0; }
+            #navbar ul { margin: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div id="navbar">
+            <img src="logo.webp" alt="شعار يداً بيد">
+            <nav>
+                <ul>
+                    <li><a href="#about">من نحن؟</a></li>
+                    <li><a href="#login">تسجيل الدخول</a></li>
+                    <li><a href="#create-account">إنشاء حساب</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="content">
+            <h1>يداً بيد</h1>
+            <p>يدٌ تعطي بحب، ويدٌ تستقبل بفرحة... اجعل ما لديك يصل لمن يحتاجه وكن جزءًا من حكاية عطاء جديدة.</p>
+            <a href="#" class="btn btn-primary">اضغط للتبرع</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="about">
+            <div class="container">
+                <div class="title">
+                    <h2>من نحن؟</h2>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>
+                            نحن فريق يطمح إلى تسخير التقنية لخدمة المجتمع وتعزيز روح العطاء، من خلال بناء منظومة رقمية تربط المتبرعين بالمحتاجين بطريقة منظمة وآمنة ومجانية. نؤمن بأن حفظ كرامة المستفيدين هو أساس عملنا.
+                        </p>
+                        <p>
+                            نعمل على تقليل الهدر عبر إعادة توزيع الملابس الصالحة للاستخدام وتحويلها إلى قيمة حقيقية تعود بالنفع على الأسر المحتاجة، وبأسلوب يحترم خصوصيتهم.
+                        </p>
+                        <p>
+                            وفي إطار مشروعنا، نتيح للمحتاج حرية اختيار الملابس وتنسيقها بنفسه، ليشعر بالاستقلالية والراحة، وليحصل على تجربة إنسانية تحفظ كرامته وتلبي احتياجاته الحقيقية.
+                        </p>
+                        <a href="#" class="btn btn-secondary">المزيد من المعلومات</a>
+                    </div>
+                    <div class="about-image">
+                        <img src="1.jpg" alt="فريق يداً بيد">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
